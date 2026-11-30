@@ -17,3 +17,5 @@ Aplicación web y móvil desarrollada en React con Vite y Bootstrap 5, integrada
 - **Autenticación:** Registro de nuevos usuarios, inicio y cierre de sesión con **Firebase Authentication** (`createUserWithEmailAndPassword`, `signInWithEmailAndPassword`, `signOut`, `onAuthStateChanged`).
 - **Almacenamiento de Archivos:** Carga, vista previa de imágenes, descarga y eliminación de archivos en la nube mediante codificación Base64 en Firestore.
 - **Empaquetado Móvil:** Configuración de Apache Cordova, Gradle y Android Studio para exportación y firma de APK.
+
+**Aplicación Web (Netlify):** https://stellar-tartufo-fe6486.netlify.app
